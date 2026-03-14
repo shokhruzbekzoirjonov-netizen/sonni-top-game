@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="d-flex flex-row justify-content-center align-items-center vh-100 flex-column gap-3">
+    <a class="position-absolute top-0 start-0 btn btn-primary" href="https://youtu.be/ZM6aSfwrKws?si=3gyQS5glHvLNKaTf">Men o'qiyotgan online maktab!</a>
+    <a class="position-absolute top-0 end-0 btn btn-primary" href="https://yandex.com/games/">Zerikmang!</a>
+    <h1>sonni top😎!</h1>
+    <h2>1 dan 10 gacha bo'lgan sonlarni kiriting!</h2>
+  <input class="w-40 h-40" placeholder="Qaysi son kiritasiz?" type="number" id="guestInput" class="form-control"/>
+  <button onclick="checkNumber()" class="btn btn-primary">Boshlash</button>
+  <p id="massages">Tayyormisiz!</p>
+  <script src="./s.js"></script>
+  </div>
+    <div class="position-absolute bottom-0 start-50 translate-middle-x d-flex justify-content-center align-items-center flex-column gap-3">
+    <h4>O'yin qoidalari:</h4>
+    <ol>
+      <li><p class="bg-primary text-white  d-flex justify-content-center align-items-center">Qaysi son kiritasiz?</p>degan yozuvni bosib hohlagan 1 dan 10 gacha bo'lgan sonlarni kiriting,</li>
+      <li>Agar to'g'ri son topilsa, o'yin "tabriklaymiz, to'g'ri topdingiz!😍😍😍" degan yozuvni ko'rsatadi,</li>
+      <li>Agar noto'g'ri son kiritilsa, o'yin "kichik son yoizng!" yoki "katta son yoizng!" degan xabarni ko'rsatadi,</li>
+      <li>va o'yinni ko'pchilik bilan o'ynash mumkin, agar to'g'ri topgan bo'lsangiz "reload tugmasini" bosing.</li>
+    </ol>
+  </div>
+
+  <div class="d-flex justify-content-center gap-3 mb-4">
+    <span class="badge rounded-pill bg-dark p-2 px-3">
+        Level: <span id="levelDisplay">1</span>
+    </span>
+    <span class="badge rounded-pill bg-warning text-dark p-2 px-3 shadow-sm">
+        🪙 Coins: <span id="coinDisplay">0</span>
+    </span>
+</div>
+  </body>
+
+</html>
